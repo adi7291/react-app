@@ -7,7 +7,13 @@
 </head>
 <body>
   <div id="root">
-    <h1>Hello world from HTML!! </h1>
+    
   </div>
+  <script>
+    let heading = document.createElement('h1')
+    heading.innerText='Hello World from JS!!!!'
+    const rootElement = document.getElementById('root')
+    rootElement.appendChild(heading)
+  </script>
 </body>
 </html>
