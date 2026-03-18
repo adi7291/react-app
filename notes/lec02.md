@@ -1,0 +1,22 @@
+- Using CDN is not a good way to use React in our code.
+- CDN has is fix version so if we will use it we cannot get the latest version.
+- we have install parcel , react-dom so we can use it and remove CDN link from index.html 
+
+# PARCEL
+- ---------
+- Dev Build
+- Local server
+- HMR (Hot Module replacement)
+- File watching algorithm
+- Caching - Faster Build
+- Image optimization
+- Minification
+- Bundling
+- Compress
+- Consistent Hashing
+- Code Splitting
+- Differential Bundling
+- Error Handling
+- HTTPs
+- Tree Shaking removes unused code
+- Different PROD AND DEV BUNDLE

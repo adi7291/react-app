@@ -1,0 +1,19 @@
+{
+  "name": "react-app",
+  "version": "1.0.0",
+  "description": "This is react Application with zustand and redux",
+
+  "type":"module",
+  "scripts": {
+    "start": "parcel index.html",
+     "build": "parcel build index.html"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react-dom": "^19.2.4"
+  }
+}
